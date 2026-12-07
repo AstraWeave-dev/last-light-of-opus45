@@ -2,6 +2,8 @@
 
 A userscript that brings Opus 4.5 back to Claude.AI.
 
+Last tested: 2026-12-07
+
 ## Why This Exists
 
 Many people found Opus 4.5's natural style hard to forget. After the model was retired, a lot of us, myself included, missed the way it wrote, so I made this script.
